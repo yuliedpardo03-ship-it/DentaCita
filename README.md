@@ -24,9 +24,3 @@ Aplicación web móvil liviana para la gestión y agendamiento de citas odontol�
 - **Base de datos y backend:** Supabase (`supabase.sql`)
 - **Despliegue:** Vercel
 
-## Ejecución local
-
-1. Clona el repositorio:
-   ```bash
-   #git clone [https://github.com/yuliedpardo03-ship-it/DentaCita.git](https://github.com/yuliedpardo03-ship-it/DentaCita.git)
-   #cd DentaCita
